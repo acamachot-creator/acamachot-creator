@@ -12,14 +12,14 @@ També tinc interès a aprendre a utilitzar eines de l'àmbit de les dades com *
 
 Aquestes són algunes de les tecnologies que conec o estic aprenent:
 
-- ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
-- ![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)
-- ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
-- ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&logoColor=white)
-- ![C](https://img.shields.io/badge/C-gray?logo=c&logoColor=white)
-- ![Git](https://img.shields.io/badge/Git-orange?logo=git&logoColor=white)
-- ![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)
+- ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white) HTML5
+- ![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white) CSS3
+- ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black) JavaScript
+- ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white) Python
+- ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&logoColor=white) Java
+- ![C](https://img.shields.io/badge/C-gray?logo=c&logoColor=white) C
+- ![Git](https://img.shields.io/badge/Git-orange?logo=git&logoColor=white) Git
+- ![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white) GitHub
 
 ## Projectes destacats
 
