@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola soc Aitor Camacho 👋
 
-<!--
-**acamachot-creator/acamachot-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Presentació
+Sóc estudiant de **Desenvolupament d' Aplicacions Web (DAW)** i m'interesa el mon de les dades i el desenvolupament web. Tinc inquietud per aprende a utilitzar eines de l'entorn del mon de les dades com *Anaconda*, *Jupiter Notebook*, *Pandas*, *NumPy*, entre d'altres.
 
-Here are some ideas to get you started:
+## Tecnologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aquestes són algunes de les tecnologies que s'utilitzen:
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Java
+- C
+- Git i GitHub
+
+## Projectes
+**Projecte de markdown**
+Enllaç: [Projecto Markdown](https://github.com/acamachot-creator/pacman-git)
+
+
+## Contacte
+- **Correu electronic:** aitorcamachotorres@gmail.com
+- **[GitHub]**(https://github.com/acamachot-creator)
+
+
